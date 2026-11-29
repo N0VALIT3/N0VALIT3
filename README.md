@@ -21,7 +21,7 @@
 <details>
  <summary>　nominations!</summary>
 
-- [pt-frskn Voidpizza Shipper](https://github.com/pt-of-forsaken) & [animal-town Arctic fox](https://github.com/animal-town) & [pt-everypony Medkit (P!)](https://github.com/pt-everypony) & [pt-hall-of-fans as Medkit](https://github.com/pt-hall-of-fans) & [pt-friendships tyy family:3](https://github.com/pt-friendships) & [the-tempist as Mitsi](https://github.com/THE-TEMPIST)
+- [pt-frskn Voidpizza Shipper](https://github.com/pt-of-forsaken)　[animal-town Arctic fox](https://github.com/animal-town)　[pt-ship-nominations as astro (mw sprout)](https://github.com/pt-ship-nominations　[pt-everypony Medkit (P!)](https://github.com/pt-everypony)　[pt-hall-of-fans as Medkit](https://github.com/pt-hall-of-fans)　[pt-friendships tyy family:3](https://github.com/pt-friendships)　[the-tempist as Mitsi](https://github.com/THE-TEMPIST)
 </details>
 
 <p align="center">
