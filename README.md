@@ -3,6 +3,9 @@
 
 ![:3](https://github-production-user-asset-6210df.s3.amazonaws.com/239938820/727292804-e589727b-64ab-4869-b206-3b1e6b89c640.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230715Z&X-Amz-Expires=300&X-Amz-Signature=1a7fa237d7548b4f09c7343b78caecc76b1f7b53853f0eb6403b83b4169c41b3&X-Amz-SignedHeaders=host&response-content-type=image%2Fpng)
 <details>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B5B6A&width=510&height=55&lines=%E3%80%80%E3%80%80And+I+am+the+idiot+w+the+painted+face;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80In+the+corner%2C+taking+up+space;But+when+HE+walks+in%2C+I'm+loved%2C+I'm+loved;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80%E2%A0%80Me+and+MY+husband...;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80..+We're+doing+better+%E2%99%A1;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%8001%2F01%2F2026++%3C3)](https://git.io/typing-svg)
+
  <summary>　　　　　　　♡</summary>
   
 <table>
@@ -14,8 +17,6 @@
 <tr><td align="center">
 
 </details>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=5E5390&width=510&height=55&lines=%E3%80%80%E3%80%80And+I+am+the+idiot+w+the+painted+face;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80In+the+corner%2C+taking+up+space;But+when+HE+walks+in%2C+I'm+loved%2C+I'm+loved;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80%E2%A0%80Me+and+MY+husband...;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80..+We're+doing+better+%E2%99%A1;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%8001%2F01%2F2026++%3C3)](https://git.io/typing-svg)
 
 
 　　　　　Sign my [atabook](https://dd0ctor.atabook.org/) & [Straw!!](https://medicinall.straw.page/) & leave me a wish on my [tree](https://decomytree.net/t/Yp2M7G) heh!
