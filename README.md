@@ -23,7 +23,7 @@
 　
 
 <details>
- <summary>　᷼ᵐʸ 𝑎ᩧּ𝑤𝑎𝑟ּ𝑑𝑠 ֵ⏔⏔゛</summary>
+ <summary>　᷼ᵐʸ 𝐚𝐰𝐚𝐫𝐝𝐬 ֵ⏔⏔゛</summary>
 
 - [pt-frskn as Voidpizza Shipper](https://github.com/pt-of-forsaken)　[animal-town as Arctic fox](https://github.com/animal-town)　[pt-ship-nominations as astro (moonberry ship w bf<3)](https://github.com/pt-ship-nominations)　[pt-everypony as Medkit (P!) + Kim (ship w bf♡)](https://github.com/pt-everypony)　[pt-hall-of-fans as Medkit (P!)](https://github.com/pt-hall-of-fans)　[pt-friendships tyy family:3](https://github.com/pt-friendships)　[the-tempist as Mitsi (AvA)](https://github.com/THE-TEMPIST)
 </details>
