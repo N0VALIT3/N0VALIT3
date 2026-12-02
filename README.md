@@ -12,7 +12,6 @@
 
 <table>
 <tr><td align="center">
-</td></tr>
 
 </details>
 
@@ -27,12 +26,6 @@
 
 - [pt-frskn as Voidpizza Shipper](https://github.com/pt-of-forsaken)　[animal-town as Arctic fox](https://github.com/animal-town)　[pt-ship-nominations as astro (moonberry ship w bf<3)](https://github.com/pt-ship-nominations)　[pt-everypony as Medkit (P!) + Kim (ship w bf♡)](https://github.com/pt-everypony)　[pt-hall-of-fans as Medkit (P!)](https://github.com/pt-hall-of-fans)　[pt-friendships tyy family:3](https://github.com/pt-friendships)　[the-tempist as Mitsi (AvA)](https://github.com/THE-TEMPIST)
 </details>
-
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fku4x7cca2kh2l4ixtdmh4p2ce&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ededed&bar_color_cover=false">
-  </a>
-</p>
 
 　　me nd my [pookie](https://github.com/ss0rucr) btw!
 
