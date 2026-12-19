@@ -4,7 +4,8 @@
 
 ![.](https://github-production-user-asset-6210df.s3.amazonaws.com/239938820/749370164-169cea01-31a3-443b-be14-ac40dd53da11.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T095458Z&X-Amz-Expires=300&X-Amz-Signature=bc60be40588d31b213f7d3bcc1abe0f6da0460abd6cd56e99ecd015b9c462940&X-Amz-SignedHeaders=host&response-content-type=image%2Fgif)
 
-<a href="https://github.com/pt-ship-nominations "> <img src="[![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=9E8F30&center=true&repeat=false&width=122&height=25&lines=pt-ship-nominations)](https://git.io/typing-svg)"
+<a href="https://github.com/pt-ship-nominations ">
+  <img src="[![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=9E8F30&center=true&repeat=false&width=122&height=25&lines=pt-ship-nominations)](https://git.io/typing-svg)"
 
 . 
 
