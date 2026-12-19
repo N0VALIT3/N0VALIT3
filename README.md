@@ -1,5 +1,9 @@
 ![.](https://github-production-user-asset-6210df.s3.amazonaws.com/239938820/749351104-f1f7e52f-f369-48d0-ac0b-ca24197b411a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T091431Z&X-Amz-Expires=300&X-Amz-Signature=dd9521e5c44f6815c98c1d0a40e25f6731b748160a609200aede6dda30f67ea1&X-Amz-SignedHeaders=host&response-content-type=image%2Fpng)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&duration=1&color=72BCAA&repeat=false&width=259&height=35&lines=%F0%9D%85%84%E3%80%80%E3%80%80%CB%96+Intoxicate+me)](https://git.io/typing-svg)
+
+
+.
 <details>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B5B6A&width=510&height=55&lines=%E3%80%80%E3%80%80And+I+am+the+idiot+w+the+painted+face;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80In+the+corner%2C+taking+up+space;But+when+HE+walks+in%2C+I'm+loved%2C+I'm+loved;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80%E2%A0%80Me+and+MY+husband...;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80..+We're+doing+better+%E2%99%A1;%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%8001%2F01%2F2026++%3C3)](https://git.io/typing-svg)
