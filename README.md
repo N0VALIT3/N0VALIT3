@@ -2,6 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&duration=1&color=9A9D41&center=true&repeat=false&width=45&height=35&lines=%E3%80%80%EA%AA%86%E0%A7%8E%D6%B5+)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&duration=1&color=72BCAA&repeat=false&width=171&height=35&lines=%F0%9D%85%84%E3%80%80%E3%80%80%CB%96+Intoxicate+me)](https://git.io/typing-svg) [![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&duration=1&color=8BA865&repeat=false&width=109&height=35&lines=now.%E3%80%80%E2%99%A1%E3%82%99%D6%B5%E3%80%80%F0%91%81%AC)](https://git.io/typing-svg)
 
+![.](https://github-production-user-asset-6210df.s3.amazonaws.com/239938820/749370164-169cea01-31a3-443b-be14-ac40dd53da11.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T095458Z&X-Amz-Expires=300&X-Amz-Signature=bc60be40588d31b213f7d3bcc1abe0f6da0460abd6cd56e99ecd015b9c462940&X-Amz-SignedHeaders=host&response-content-type=image%2Fgif)
 
 .
 <details>
