@@ -8,6 +8,7 @@
   <img src="[![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=9E8F30&center=true&repeat=false&width=122&height=25&lines=pt-ship-nominations)](https://git.io/typing-svg)" alt="."
 </a>
 
+. 
 
 <details>
 
