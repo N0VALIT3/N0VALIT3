@@ -6,6 +6,8 @@
 
 <a href="https://github.com/pt-ship-nominations"><img src="https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=9E8F30&center=true&repeat=false&width=112&height=25&lines=pt-ship-nominations" alt="Typing SVG" /></a> + <a href="https://github.com/pt-everypony"><img src="https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=9E8F30&center=true&repeat=false&width=80&height=25&lines=pt-everypony" alt="Typing SVG" /></a> + <a href="https://github.com/PonyTown-collective"><img src="https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=9E8F30&center=true&repeat=false&width=113&height=25&lines=PonyTown-collective" alt="Typing SVG" /></a>
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=81B187&center=true&repeat=false&width=112&height=20&lines=%E3%80%80%E3%80%80%E3%80%80%E3%80%80with+my)](https://git.io/typing-svg)
+
 
 . 
 
