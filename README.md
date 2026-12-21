@@ -8,9 +8,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=81B187&center=true&repeat=false&width=74&height=20&lines=%E3%80%80%E3%80%80with+my)](https://git.io/typing-svg) <a href="https://github.com/ss0rucr"><img src="https://readme-typing-svg.demolab.com?font=Indie+Flower&size=14&duration=1&color=8BA865&center=true&repeat=false&width=60&height=25&lines=Pookie+%E2%99%A1" alt="Typing SVG" /></a> ° [![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&size=16&duration=1&color=72BCAA&center=true&repeat=false&width=186&height=24&lines=Follow+him+bc+he+is+GOAT!!+%3A3)](https://git.io/typing-svg)
 
-
-. 
-
 <details>
 
 hii wip wip
